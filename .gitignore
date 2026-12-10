@@ -2,3 +2,4 @@
 *.a
 antman/antman
 giantman/giantman
+*.data
