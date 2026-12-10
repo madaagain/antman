@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <title>Antman - Itsy Bitsy Bytes</title>
+    <link rel="stylesheet" href="assets/main.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <h1 class="site-title">Antman &amp; Giantman</h1>
+      <p class="tagline">Lossless compression for lyrics, HTML and P3 images</p>
+    </header>
+    <main>
+      <section id="usage">
+        <h2>Usage</h2>
+        <pre><code>./antman/antman file.txt 1 &gt; packed.data
+./giantman/giantman packed.data 1 &gt; file.txt</code></pre>
+      </section>
+      <section id="types">
+        <h2>File types</h2>
+        <ul>
+          <li><strong>1</strong> &mdash; song lyrics: words, spaces, punctuation and newlines</li>
+          <li><strong>2</strong> &mdash; HTML pages, which can contain any character</li>
+          <li><strong>3</strong> &mdash; plain PPM (P3) images written in ASCII</li>
+        </ul>
+      </section>
+      <section id="results">
+        <h2>Results</h2>
+        <table class="results">
+          <thead>
+            <tr><th>File</th><th>Original</th><th>Compressed</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>lyrics.txt</td><td>930</td><td>273</td></tr>
+            <tr><td>image.ppm</td><td>129006</td><td>128</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>Made with care, one bit at a time.</p>
+    </footer>
+  </body>
+</html>
